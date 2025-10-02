@@ -10,9 +10,10 @@ I am a Forestry Engineering graduate from the Federal University of Tocantins (U
 - ✍️ I am always looking for new ways to apply data analysis to solve real-world problems.
 
 ## Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=python,tensorflow,sklearn,anaconda,ubuntu,git,github,aws,vscode,docker&perline=5)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,tensorflow,sklearn,anaconda,ubuntu,git,github,aws,vscode,docker)](https://skillicons.dev)
+<!--
 ![Padawanh's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Padawanh&theme=tokyonight&show_icons=true&hide_border=false&layout=compact)
-
+-->
 <!--
 ![Padawanh's Streak](https://github-readme-streak-stats.herokuapp.com/?user=Padawanh&theme=tokyonight&hide_border=false)
 -->
