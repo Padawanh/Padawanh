@@ -2,11 +2,6 @@
 
 I am a Forestry Engineering graduate from the Federal University of Tocantins (UFT) and a Data Science Specialist from PUC-Minas, with a strong passion for technology and data analysis. Currently, I work as a Data Scientist at BIP, where I connect businesses to more informed, data-driven decisions.
 
-![My Stats](https://github-readme-stats.vercel.app/api?username=Padawanh&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
-<!--
-![My Stats](https://github-readme-stats.vercel.app/api?username=Padawanh&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
--->
-
 ## 🚀 About Me
 
 - 🔭 I am currently working as a Data Scientist at BIP, transforming data into strategic insights to drive business growth.
@@ -15,7 +10,16 @@ I am a Forestry Engineering graduate from the Federal University of Tocantins (U
 - ✍️ I am always looking for new ways to apply data analysis to solve real-world problems.
 
 ## Tech Stack
-[![My Skills](https://skillicons.dev/icons?i=python,pyspark,sql,powerbi)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,tensorflow,sklearn,anaconda,ubuntu,git,github,aws,vscode,docker&perline=5)](https://skillicons.dev)
+![Padawanh's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Padawanh&theme=tokyonight&show_icons=true&hide_border=false&layout=compact)
+
+<!--
+![Padawanh's Streak](https://github-readme-streak-stats.herokuapp.com/?user=Padawanh&theme=tokyonight&hide_border=false)
+-->
+<!--
+![My Stats](https://github-readme-stats.vercel.app/api?username=Padawanh&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
+-->
+
 
 ## 🌱 Currently Exploring
 
@@ -23,7 +27,7 @@ I am a Forestry Engineering graduate from the Federal University of Tocantins (U
   - Exploring Deep Learning techniques and their applications.
   - Understanding design patterns in Data Science and MLOps.
   - Diving into ETL practices and exploratory data analysis (EDA).
-  - 
+    
 ## 🏆 Achievements
 
 - 🌟 Completed significant projects, including anomaly detection models and predictive analysis for sectors like retail and agribusiness.
